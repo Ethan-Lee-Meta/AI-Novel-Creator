@@ -1,0 +1,5 @@
+{
+  "name": "AI Novel Creator",
+  "description": "A local-first, AI-powered novel writing assistant featuring a three-level memory system and direct Gemini API integration.",
+  "requestFramePermissions": []
+}
